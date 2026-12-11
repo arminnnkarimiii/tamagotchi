@@ -1,1 +1,1 @@
-# tamagotchi van armin
+# tamagotchi
